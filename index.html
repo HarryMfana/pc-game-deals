@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse PC game deals and compare prices in South African Rand.">
+  <title>PC Game Deals</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="deals.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="#" aria-label="PC Game Deals home">PC<span>Deals</span></a>
+      <p class="header-note">Find your next game for less.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">THE GAMING DEALS BOARD</p>
+      <h1>Great games.<br><span>Better prices.</span></h1>
+      <p class="hero-copy">Browse the supplied game deals and see which titles are currently discounted.</p>
+    </section>
+
+    <section class="toolbar" aria-label="Game filters">
+      <label class="search-wrap" for="search-input">
+        <span class="visually-hidden">Search games by title</span>
+        <span aria-hidden="true">⌕</span>
+        <input id="search-input" type="search" placeholder="Search games..." autocomplete="off">
+      </label>
+      <label class="filter-wrap" for="sale-filter">
+        <span class="visually-hidden">Filter games</span>
+        <select id="sale-filter">
+          <option value="all">All games</option>
+          <option value="sale">On sale only</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="summary" aria-live="polite">
+      <p id="results-count">Loading games...</p>
+      <p id="cheapest-game"></p>
+    </section>
+
+    <section id="games-grid" class="games-grid" aria-label="Available PC games"></section>
+    <p id="empty-state" class="empty-state" hidden>No games match your search. Try another title.</p>
+
+    <footer class="site-footer">
+      <p>Prices are shown in South African Rand (ZAR).</p>
+    </footer>
+  </main>
+</body>
+</html>
